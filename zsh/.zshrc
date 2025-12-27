@@ -1,0 +1,60 @@
+export ZSH="$HOME/.oh-my-zsh"
+
+ZSH_THEME="agnoster"
+
+plugins=(
+  git
+  z
+  zsh-autosuggestions
+  zsh-syntax-highlighting
+)
+
+source $ZSH/oh-my-zsh.sh
+
+export TERM="xterm-256color"
+autoload -U colors && colors
+
+alias gs="git status"
+alias ga="git add ."
+alias gr="git restore --staged ."
+alias gc="git commit -m"
+alias gp="git push"
+alias gl="git log --oneline --graph"
+alias dev="pnpm dev"
+alias clearzsh=": > ~/.zsh_history && exec zsh"
+alias showname="PROMPT='%F{cyan}%n@%m%f %F{blue}%~%f $(git_prompt_info) %# '"
+alias hidename="PROMPT='%F{blue}%~%f $(git_prompt_info) %# '"
+alias ll="ls -la"
+alias t1="tree -L 1"
+alias t2="tree -L 2"
+alias t3="tree -L 3"
+
+export PNPM_HOME="$HOME/Library/pnpm"
+export PATH="$PNPM_HOME:$PATH"
+
+HISTFILE=~/.zsh_history
+HISTSIZE=10000
+SAVEHIST=10000
+
+setopt PROMPT_SUBST
+# PROMPT='%F{cyan}%n@%m%f %F{blue}%~%f $(git_prompt_info) %# '
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+
+export GPG_TTY=$(tty)
+
+preexec() { echo -ne "\033]1;MyTerminal\007" }
+precmd()  { echo -ne "\033]0;Terminal\007" }
+
+export PYENV_ROOT="$HOME/.pyenv"
+export PATH="$PYENV_ROOT/bin:$PATH"
+eval "$(pyenv init --path)"
+export PATH="/opt/homebrew/opt/openjdk@21/bin:$PATH"
+export JAVA_HOME="/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home"
+
+export PATH="$PATH:/Applications/IntelliJ IDEA.app/Contents/MacOS"
+export PATH=$PATH:$(go env GOPATH)/bin
+export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
+
+eval "$(starship init zsh)"
