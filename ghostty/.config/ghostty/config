@@ -1,0 +1,38 @@
+theme = "GitHub Dark High Contrast"
+
+font-size = 14
+
+font-family = ""
+font-family = "SF Mono"
+
+font-style = "Regular"
+font-style-bold = "Bold"
+font-style-italic = "Italic"
+font-style-bold-italic = "Bold Italic"
+
+cursor-style = block
+cursor-style-blink = false
+shell-integration-features = no-cursor
+
+window-step-resize = true
+window-width = 115
+window-height = 35
+window-padding-x = 5
+window-padding-y = 5
+
+bold-is-bright = true
+macos-option-as-alt = left
+term = xterm-256color
+mouse-hide-while-typing = true
+
+background-image = "./assets/space.jpeg"
+background-image-fit = cover
+background-image-position = center
+background-image-repeat = false
+
+background-opacity = 0.95
+background-image-opacity = 0.40
+background-blur = 20
+background-opacity-cells = true
+
+background-image-opacity = 0.4
