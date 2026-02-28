@@ -1,6 +1,6 @@
-theme = "GitHub Dark High Contrast"
+theme = "Catppuccin Mocha"
 
-font-size = 14
+font-size = 16
 
 font-family = ""
 font-family = "SF Mono"
@@ -25,12 +25,12 @@ macos-option-as-alt = left
 term = xterm-256color
 mouse-hide-while-typing = true
 
-background-image = "./assets/space.jpeg"
+# background-image = "./assets/space.jpeg"
 background-image-fit = cover
 background-image-position = center
 background-image-repeat = false
 
-background-opacity = 0.95
+background-opacity = 1
 background-image-opacity = 0.40
 background-blur = 20
 background-opacity-cells = true

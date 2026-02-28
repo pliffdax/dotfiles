@@ -19,8 +19,7 @@ alias ga="git add ."
 alias gr="git restore --staged ."
 alias gc="git commit -m"
 alias gp="git push"
-alias gl="git log --oneline --graph"
-alias dev="pnpm dev"
+alias gl="git log --date=iso8601 --pretty=fuller --show-signature"
 alias clearzsh=": > ~/.zsh_history && exec zsh"
 alias showname="PROMPT='%F{cyan}%n@%m%f %F{blue}%~%f $(git_prompt_info) %# '"
 alias hidename="PROMPT='%F{blue}%~%f $(git_prompt_info) %# '"
@@ -28,6 +27,11 @@ alias ll="ls -la"
 alias t1="tree -L 1"
 alias t2="tree -L 2"
 alias t3="tree -L 3"
+alias ta='tmux attach -t $(tmux ls | fzf | cut -d: -f1)'
+alias gco='git branch | fzf | xargs git checkout'
+alias zz='z -l | fzf --reverse --height 40% | awk "{print \$2}" | xargs cd'
+alias fp='fzf --preview "bat --style=numbers --color=always --line-range :500 {}"'
+alias fn='file=$(fzf --preview "bat --style=numbers --color=always --line-range :500 {}") && [ -n "$file" ] && nvim "$file"'
 
 export PNPM_HOME="$HOME/Library/pnpm"
 export PATH="$PNPM_HOME:$PATH"
