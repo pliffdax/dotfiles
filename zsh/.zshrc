@@ -28,10 +28,12 @@ alias t1="tree -L 1"
 alias t2="tree -L 2"
 alias t3="tree -L 3"
 alias ta='tmux attach -t $(tmux ls | fzf | cut -d: -f1)'
+alias tls='tmux ls'
 alias gco='git branch | fzf | xargs git checkout'
 alias zz='z -l | fzf --reverse --height 40% | awk "{print \$2}" | xargs cd'
 alias fp='fzf --preview "bat --style=numbers --color=always --line-range :500 {}"'
 alias fn='file=$(fzf --preview "bat --style=numbers --color=always --line-range :500 {}") && [ -n "$file" ] && nvim "$file"'
+alias reloadzshall='tmux list-panes -a -F "#{pane_id} #{pane_current_command}" | awk '\''$2=="zsh"{print $1}'\'' | while read -r pane; do tmux send-keys -t "$pane" "source ~/.zshrc && exec zsh" C-m; done'
 
 export PNPM_HOME="$HOME/Library/pnpm"
 export PATH="$PNPM_HOME:$PATH"
@@ -62,3 +64,8 @@ export PATH=$PATH:$(go env GOPATH)/bin
 export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
 
 eval "$(starship init zsh)"
+
+export STM32CubeMX_PATH=/Applications/STMicroelectronics/STM32CubeMX.app/Contents/Resources
+
+export KEYTIMEOUT=1
+bindkey -v

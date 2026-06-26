@@ -13,6 +13,9 @@ return {
       html = { "prettierd", "prettier" },
       css = { "prettierd", "prettier" },
 
+      markdown = { "prettierd", "prettier" },
+      mdx = { "prettierd", "prettier" },
+
       go = { "goimports", "gofmt" },
 
       python = { "ruff" },

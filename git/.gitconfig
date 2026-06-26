@@ -13,4 +13,6 @@
 [init]
 	defaultBranch = main
 [core]
-	editor = nvim
+	editor = zed --wait
+[sequence]
+	editor = zed --wait

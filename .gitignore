@@ -5,3 +5,6 @@ gh/.config/gh/hosts.yml
 **/.DS_Store
 gh/.config/gh/hosts.yml
 tmux/.config/tmux/plugins/
+zed/.config/zed/prompts/
+zed/.config/zed/**/*.mdb
+zed/.config/zed/**/lock.mdb
