@@ -25,6 +25,7 @@
 | --- | --- | --- |
 | Git panel | `Space g g`, `Space g s` | `-` |
 | Project diff | `Space g d` | `Ctrl-G D` |
+| Copy permalink to line | `Space g l` | `-` |
 | Toggle selected diff hunks | `Space g h d` | `Cmd-'` |
 | Next git hunk | `-` | `] h` |
 | Previous git hunk | `-` | `[ h` |
@@ -35,6 +36,12 @@
 | --- | --- | --- |
 | Agent panel | `Space a a` | `-` |
 | New thread menu | `Space a n` | `-` |
+| New thread in current group | `Space a N` | `-` |
+| Threads sidebar | `Space a S` | `Cmd-Alt-J` |
+| Thread history | `Space a h` | `Cmd-G` when agent is focused |
+| Thread switcher | `Space a t` | `-` |
+| Previous thread | `Space a [` | `Ctrl-Shift-Tab` when agent is focused |
+| Next thread | `Space a ]` | `Ctrl-Tab` when agent is focused |
 | Inline assistant | `Space a i` | `-` |
 
 ## Markdown
@@ -68,6 +75,8 @@
 | --- | --- | --- |
 | Previous tab / item | `-` | `Shift-H` |
 | Next tab / item | `-` | `Shift-L` |
+| Move tab left | `Space b h` | `-` |
+| Move tab right | `Space b l` | `-` |
 | Close active tab | `Space b d` | `Shift-Q` |
 | Close other tabs | `Space b o` | `-` |
 | Save | `-` | `Ctrl-S`, `Cmd-S` |

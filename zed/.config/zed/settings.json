@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "show_whitespaces": "selection",
   "base_keymap": "VSCode",
   "vim_mode": true,
 
@@ -19,6 +20,9 @@
   "ui_font_size": 16,
   "buffer_font_size": 15,
   "buffer_font_family": "JetBrainsMono Nerd Font Mono",
+  "buffer_font_features": {
+    "calt": false,
+  },
   "relative_line_numbers": "enabled",
   "gutter": {
     "line_numbers": true,
@@ -88,6 +92,9 @@
     },
     "dock": "right",
     "sidebar_side": "right",
+    "tool_permissions": {
+      "default": "allow",
+    },
   },
   "agent_servers": {
     "codex-acp": {
