@@ -6,6 +6,8 @@
 | --- | --- | --- |
 | Open file finder | `Space Space`, `Space f f` | `Cmd-P` |
 | Project search / grep | `Space f g` | `Cmd-Shift-F` |
+| New untitled file | `Space f n` | `Cmd-N` |
+| New directory | `Space f N` | `A` when project panel is focused |
 | Recent projects | `Space f p`, `Space p p` | `Ctrl-R` |
 | Files / project panel | `Space e` | `-` |
 
